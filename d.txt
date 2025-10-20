@@ -1,0 +1,31 @@
+Circles365 is a privacy-focused daily photo journal app that transforms how users capture and experience their
+personal memories. Currently available on iOS, we're seeking an Apple Vision Pro developer kit to explore the
+revolutionary potential of spatial computing for intimate memory preservation.
+
+Innovative visionOS Vision:
+
+We aim to create the first truly immersive memory experience by leveraging Vision Pro's spatial capabilities.
+Users would capture daily moments as they do today, but experience them in an entirely new dimension:
+
+- Spatial Photo Galleries: Arrange memories in 3D space, creating personalized memory rooms that users can
+navigate and explore
+- Gesture-Driven Interaction: Intuitive hand tracking for browsing photos, viewing metadata, and organizing
+memories without traditional interfaces
+- Immersive Timeline Views: Visualize 365 days of memories as an interactive spatial timeline, making patterns and
+milestones more discoverable
+- Collaborative Memory Sharing: Enable multiple users to view shared memories together in shared space,
+strengthening connections
+
+Technical Foundation:
+
+Built on Apple's CloudKit framework with end-to-end encryption, Circles365 already prioritizes privacy—the perfect
+foundation for responsible Vision Pro development. Our existing multi-language support (English, German, Italian,
+Slovenian) ensures accessibility from launch.
+
+Why Vision Pro:
+
+This device represents the natural evolution for personal memory apps. Spatial computing transforms passive photo
+viewing into an immersive, emotionally resonant experience that honors how humans naturally remember—through
+spatial and contextual association.
+
+We're excited to pioneer this frontier of memory technology responsibly.

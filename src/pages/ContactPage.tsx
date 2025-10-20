@@ -28,16 +28,7 @@ export default function ContactPage() {
     const { subject, name, email, device, message } = formData;
     const messageText = `Name: ${name}\nEmail: ${email}\nSubject: ${subject}\nDevice: ${device}\n\nMessage:\n${message}`;
 
-    let recipientEmail = 'support@circles365.app';
-    if (subject === 'bug') {
-      recipientEmail = 'bugs@circles365.app';
-    } else if (subject === 'feature') {
-      recipientEmail = 'features@circles365.app';
-    } else if (subject === 'privacy') {
-      recipientEmail = 'legal@circles365.app';
-    }
-
-    const mailtoLink = `mailto:${recipientEmail}?subject=${encodeURIComponent(
+    const mailtoLink = `mailto:support@circles365.app?subject=${encodeURIComponent(
       `${name} - ${subject || 'Inquiry'}`
     )}&body=${encodeURIComponent(messageText)}`;
 
@@ -63,57 +54,14 @@ export default function ContactPage() {
                 <h2>Get in Touch</h2>
 
                 <div style={{ marginBottom: '32px' }}>
-                  <h3>Email Support</h3>
-                  <p>For general inquiries, support requests, or feedback:</p>
+                  <h3>Contact Support</h3>
+                  <p>For any inquiries, support requests, bug reports, feature requests, or feedback:</p>
                   <p>
-                    <a href="mailto:support@circles365.app" style={{ color: '#007AFF', textDecoration: 'none', fontWeight: '500' }}>
+                    <a href="mailto:support@circles365.app" style={{ color: '#0071E3', textDecoration: 'none', fontWeight: '500', fontSize: '18px' }}>
                       support@circles365.app
                     </a>
                   </p>
                   <p style={{ fontSize: '14px', color: '#666666' }}>Response time: Within 24-48 business hours</p>
-                </div>
-
-                <div style={{ marginBottom: '32px' }}>
-                  <h3>Privacy & Legal Inquiries</h3>
-                  <p>For privacy concerns, data requests, or legal matters:</p>
-                  <p>
-                    <a href="mailto:legal@circles365.app" style={{ color: '#007AFF', textDecoration: 'none', fontWeight: '500' }}>
-                      legal@circles365.app
-                    </a>
-                  </p>
-                  <p style={{ fontSize: '14px', color: '#666666' }}>Response time: Within 30 days (as per regulations)</p>
-                </div>
-
-                <div style={{ marginBottom: '32px' }}>
-                  <h3>Bug Reports & Technical Issues</h3>
-                  <p>Found a bug? Having technical trouble? Let us know:</p>
-                  <p>
-                    <a href="mailto:bugs@circles365.app" style={{ color: '#007AFF', textDecoration: 'none', fontWeight: '500' }}>
-                      bugs@circles365.app
-                    </a>
-                  </p>
-                  <p style={{ fontSize: '14px', color: '#666666' }}>Please include your iOS version and device model</p>
-                </div>
-
-                <div style={{ marginBottom: '32px' }}>
-                  <h3>Feature Requests</h3>
-                  <p>Have an idea to make Circles365 better?</p>
-                  <p>
-                    <a href="mailto:features@circles365.app" style={{ color: '#007AFF', textDecoration: 'none', fontWeight: '500' }}>
-                      features@circles365.app
-                    </a>
-                  </p>
-                  <p style={{ fontSize: '14px', color: '#666666' }}>We review all feature requests and appreciate your input</p>
-                </div>
-
-                <div>
-                  <h3>Press & Media</h3>
-                  <p>For press inquiries and media requests:</p>
-                  <p>
-                    <a href="mailto:press@circles365.app" style={{ color: '#007AFF', textDecoration: 'none', fontWeight: '500' }}>
-                      press@circles365.app
-                    </a>
-                  </p>
                 </div>
               </div>
 
