@@ -27,13 +27,13 @@ export default function Footer() {
           <h4>Follow</h4>
           <ul>
             <li>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://twitter.com/matcldr" target="_blank" rel="noopener noreferrer">
                 Twitter
               </a>
             </li>
             <li>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
-                Instagram
+              <a href="https://discord.gg/xuZ258f5pj" target="_blank" rel="noopener noreferrer">
+                Discord
               </a>
             </li>
           </ul>
