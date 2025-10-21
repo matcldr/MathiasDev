@@ -63,6 +63,23 @@ export default function ContactPage() {
                   </p>
                   <p style={{ fontSize: '14px', color: '#666666' }}>Response time: Within 24-48 business hours</p>
                 </div>
+
+                <div style={{ marginBottom: '32px' }}>
+                  <h3>Connect on Social Media</h3>
+                  <p>Join our community on Discord or follow us on Twitter:</p>
+                  <ul style={{ listStyle: 'none', padding: 0 }}>
+                    <li style={{ marginBottom: '12px' }}>
+                      <a href="https://discord.gg/xuZ258f5pj" target="_blank" rel="noopener noreferrer" style={{ color: '#0071E3', textDecoration: 'none', fontWeight: '500' }}>
+                        Discord Community
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://twitter.com/matcldr" target="_blank" rel="noopener noreferrer" style={{ color: '#0071E3', textDecoration: 'none', fontWeight: '500' }}>
+                        Twitter
+                      </a>
+                    </li>
+                  </ul>
+                </div>
               </div>
 
               {/* FAQ Section */}
